@@ -1,0 +1,1 @@
+[[2604.05015] Video-MME-v2: Towards the Next Stage in Benchmarks for Comprehensive Video Understanding](https://arxiv.org/abs/2604.05015)

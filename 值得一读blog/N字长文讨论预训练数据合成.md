@@ -1,0 +1,1 @@
+[(19 封私信 / 72 条消息) Data reformulation: N字长文讨论预训练数据合成 - 知乎](https://zhuanlan.zhihu.com/p/2025276562749047426?share_code=10sl3RydrwrwN&utm_psn=2025990613087069129)
