@@ -1,0 +1,1 @@
+[(20 封私信 / 80 条消息) Claude Code 模型 RL训练中的Reward Hacking - 知乎](https://zhuanlan.zhihu.com/p/2026679461102330722)

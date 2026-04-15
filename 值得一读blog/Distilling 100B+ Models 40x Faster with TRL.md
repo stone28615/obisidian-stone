@@ -1,0 +1,1 @@
+[Distilling 100B+ Models 40x Faster with TRL - a Hugging Face Space by HuggingFaceTB](https://huggingface.co/spaces/HuggingFaceTB/trl-distillation-trainer)
